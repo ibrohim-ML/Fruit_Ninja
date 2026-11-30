@@ -41,7 +41,7 @@ Built using **MediaPipe Hands** for real-time hand tracking and computer vision,
 
 1. Clone this repository (or download the files):
    ```bash
-   git clone https://github.com/your-username/Fruit_Ninja.git
+   git clone https://github.com/ibrohim-ML/Fruit_Ninja.git
    ```
 2. Navigate to the project directory:
    ```bash
